@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fabricantes>
+  <fabricante>
+    <id>1</id>
+    <nombre>Siemens Mobility</nombre>
+    <pais>Alemania</pais>
+    <ciudad>Múnich</ciudad>
+    <anioFundacion>1847</anioFundacion>
+    <numeroEmpleados>40000</numeroEmpleados>
+    <especialidad>Alta velocidad</especialidad>
+    <trenes>
+      <tren>
+        <id>1</id>
+        <modelo>Velaro 370</modelo>
+        <numeroVagones>7</numeroVagones>
+        <capacidadPasajeros>385</capacidadPasajeros>
+        <velocidadMaxima>304.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>2</id>
+        <modelo>Velaro 993</modelo>
+        <numeroVagones>10</numeroVagones>
+        <capacidadPasajeros>590</capacidadPasajeros>
+        <velocidadMaxima>306.6</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>3</id>
+        <modelo>Velaro 576</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>558</capacidadPasajeros>
+        <velocidadMaxima>279.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>4</id>
+        <modelo>Velaro 909</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>558</capacidadPasajeros>
+        <velocidadMaxima>311.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>5</id>
+        <modelo>Velaro 843</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>627</capacidadPasajeros>
+        <velocidadMaxima>284.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>6</id>
+        <modelo>Velaro 346</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>488</capacidadPasajeros>
+        <velocidadMaxima>313.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>7</id>
+        <modelo>Velaro 417</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>660</capacidadPasajeros>
+        <velocidadMaxima>266.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>8</id>
+        <modelo>Velaro 364</modelo>
+        <numeroVagones>10</numeroVagones>
+        <capacidadPasajeros>570</capacidadPasajeros>
+        <velocidadMaxima>262.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>9</id>
+        <modelo>Velaro 375</modelo>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>780</capacidadPasajeros>
+        <velocidadMaxima>295.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>10</id>
+        <modelo>Velaro 143</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>402</capacidadPasajeros>
+        <velocidadMaxima>313.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>11</id>
+        <modelo>Velaro 360</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>638</capacidadPasajeros>
+        <velocidadMaxima>315.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>12</id>
+        <modelo>Velaro 703</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>420</capacidadPasajeros>
+        <velocidadMaxima>256.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>13</id>
+        <modelo>Velaro 594</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>408</capacidadPasajeros>
+        <velocidadMaxima>273.3</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>14</id>
+        <modelo>Velaro 199</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>544</capacidadPasajeros>
+        <velocidadMaxima>265.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>15</id>
+        <modelo>Velaro 773</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>513</capacidadPasajeros>
+        <velocidadMaxima>278.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>16</id>
+        <modelo>Velaro 493</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>682</capacidadPasajeros>
+        <velocidadMaxima>305.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>17</id>
+        <modelo>Velaro 407</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>504</capacidadPasajeros>
+        <velocidadMaxima>316.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>18</id>
+        <modelo>Velaro 179</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>612</capacidadPasajeros>
+        <velocidadMaxima>313.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>19</id>
+        <modelo>Velaro 159</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>390</capacidadPasajeros>
+        <velocidadMaxima>265.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>20</id>
+        <modelo>Velaro 428</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>748</capacidadPasajeros>
+        <velocidadMaxima>288.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>21</id>
+        <modelo>Velaro 783</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>440</capacidadPasajeros>
+        <velocidadMaxima>300.6</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>22</id>
+        <modelo>Velaro 822</modelo>
+        <numeroVagones>10</numeroVagones>
+        <capacidadPasajeros>600</capacidadPasajeros>
+        <velocidadMaxima>255.6</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>23</id>
+        <modelo>Velaro 931</modelo>
+        <numeroVagones>10</numeroVagones>
+        <capacidadPasajeros>590</capacidadPasajeros>
+        <velocidadMaxima>319.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>24</id>
+        <modelo>Velaro 979</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>704</capacidadPasajeros>
+        <velocidadMaxima>280.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>25</id>
+        <modelo>Velaro 252</modelo>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>684</capacidadPasajeros>
+        <velocidadMaxima>322.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+  <fabricante>
+    <id>2</id>
+    <nombre>Alstom</nombre>
+    <pais>Francia</pais>
+    <ciudad>Saint-Ouen</ciudad>
+    <anioFundacion>1928</anioFundacion>
+    <numeroEmpleados>80000</numeroEmpleados>
+    <especialidad>Trenes regionales</especialidad>
+    <trenes>
+      <tren>
+        <id>26</id>
+        <modelo>Coradia 902</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>201</capacidadPasajeros>
+        <velocidadMaxima>162.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>27</id>
+        <modelo>Coradia 172</modelo>
+        <numeroVagones>7</numeroVagones>
+        <capacidadPasajeros>560</capacidadPasajeros>
+        <velocidadMaxima>164.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>28</id>
+        <modelo>Coradia 833</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>390</capacidadPasajeros>
+        <velocidadMaxima>195.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>29</id>
+        <modelo>Coradia 504</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>616</capacidadPasajeros>
+        <velocidadMaxima>142.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>30</id>
+        <modelo>Coradia 741</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>480</capacidadPasajeros>
+        <velocidadMaxima>176.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>31</id>
+        <modelo>Coradia 281</modelo>
+        <numeroVagones>7</numeroVagones>
+        <capacidadPasajeros>434</capacidadPasajeros>
+        <velocidadMaxima>215.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>32</id>
+        <modelo>Coradia 841</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>284</capacidadPasajeros>
+        <velocidadMaxima>218.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>33</id>
+        <modelo>Coradia 965</modelo>
+        <numeroVagones>7</numeroVagones>
+        <capacidadPasajeros>441</capacidadPasajeros>
+        <velocidadMaxima>187.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>34</id>
+        <modelo>Coradia 491</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>240</capacidadPasajeros>
+        <velocidadMaxima>168.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>35</id>
+        <modelo>Coradia 806</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>340</capacidadPasajeros>
+        <velocidadMaxima>211.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>36</id>
+        <modelo>Coradia 842</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>432</capacidadPasajeros>
+        <velocidadMaxima>162.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>37</id>
+        <modelo>Coradia 874</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>305</capacidadPasajeros>
+        <velocidadMaxima>175.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>38</id>
+        <modelo>Coradia 331</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>480</capacidadPasajeros>
+        <velocidadMaxima>210.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>39</id>
+        <modelo>Coradia 766</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>315</capacidadPasajeros>
+        <velocidadMaxima>151.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>40</id>
+        <modelo>Coradia 274</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>520</capacidadPasajeros>
+        <velocidadMaxima>192.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>41</id>
+        <modelo>Coradia 669</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>444</capacidadPasajeros>
+        <velocidadMaxima>217.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>42</id>
+        <modelo>Coradia 180</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>288</capacidadPasajeros>
+        <velocidadMaxima>198.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>43</id>
+        <modelo>Coradia 794</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>201</capacidadPasajeros>
+        <velocidadMaxima>181.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>44</id>
+        <modelo>Coradia 923</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>296</capacidadPasajeros>
+        <velocidadMaxima>174.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>45</id>
+        <modelo>Coradia 373</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>496</capacidadPasajeros>
+        <velocidadMaxima>149.3</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+  <fabricante>
+    <id>3</id>
+    <nombre>CAF</nombre>
+    <pais>España</pais>
+    <ciudad>Beasain</ciudad>
+    <anioFundacion>1917</anioFundacion>
+    <numeroEmpleados>15000</numeroEmpleados>
+    <especialidad>Cercanías y metro</especialidad>
+    <trenes>
+      <tren>
+        <id>46</id>
+        <modelo>Civity 887</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>267</capacidadPasajeros>
+        <velocidadMaxima>135.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>47</id>
+        <modelo>Civity 766</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>300</capacidadPasajeros>
+        <velocidadMaxima>136.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>48</id>
+        <modelo>Civity 490</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>240</capacidadPasajeros>
+        <velocidadMaxima>100.3</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>49</id>
+        <modelo>Civity 688</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>368</capacidadPasajeros>
+        <velocidadMaxima>122.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>50</id>
+        <modelo>Civity 275</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>444</capacidadPasajeros>
+        <velocidadMaxima>135.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>51</id>
+        <modelo>Civity 553</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>440</capacidadPasajeros>
+        <velocidadMaxima>119.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>52</id>
+        <modelo>Civity 131</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>231</capacidadPasajeros>
+        <velocidadMaxima>139.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>53</id>
+        <modelo>Civity 164</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>130.3</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>54</id>
+        <modelo>Civity 406</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>480</capacidadPasajeros>
+        <velocidadMaxima>134.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>55</id>
+        <modelo>Civity 510</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>376</capacidadPasajeros>
+        <velocidadMaxima>134.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>56</id>
+        <modelo>Civity 242</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>368</capacidadPasajeros>
+        <velocidadMaxima>100.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>57</id>
+        <modelo>Civity 410</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>380</capacidadPasajeros>
+        <velocidadMaxima>131.8</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>58</id>
+        <modelo>Civity 990</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>385</capacidadPasajeros>
+        <velocidadMaxima>116.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>59</id>
+        <modelo>Civity 507</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>279</capacidadPasajeros>
+        <velocidadMaxima>124.6</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>60</id>
+        <modelo>Civity 593</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>213</capacidadPasajeros>
+        <velocidadMaxima>123.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>61</id>
+        <modelo>Civity 460</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>360</capacidadPasajeros>
+        <velocidadMaxima>113.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>62</id>
+        <modelo>Civity 552</modelo>
+        <numeroVagones>6</numeroVagones>
+        <capacidadPasajeros>552</capacidadPasajeros>
+        <velocidadMaxima>125.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>63</id>
+        <modelo>Civity 543</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>270</capacidadPasajeros>
+        <velocidadMaxima>104.2</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+  <fabricante>
+    <id>4</id>
+    <nombre>Talgo</nombre>
+    <pais>España</pais>
+    <ciudad>Madrid</ciudad>
+    <anioFundacion>1942</anioFundacion>
+    <numeroEmpleados>2500</numeroEmpleados>
+    <especialidad>Alta velocidad</especialidad>
+    <trenes>
+      <tren>
+        <id>64</id>
+        <modelo>Talgo 600</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>486</capacidadPasajeros>
+        <velocidadMaxima>224.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>65</id>
+        <modelo>Talgo 588</modelo>
+        <numeroVagones>14</numeroVagones>
+        <capacidadPasajeros>658</capacidadPasajeros>
+        <velocidadMaxima>243.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>66</id>
+        <modelo>Talgo 202</modelo>
+        <numeroVagones>14</numeroVagones>
+        <capacidadPasajeros>560</capacidadPasajeros>
+        <velocidadMaxima>220.1</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>67</id>
+        <modelo>Talgo 936</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>414</capacidadPasajeros>
+        <velocidadMaxima>262.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>68</id>
+        <modelo>Talgo 786</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>384</capacidadPasajeros>
+        <velocidadMaxima>269.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>69</id>
+        <modelo>Talgo 911</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>320</capacidadPasajeros>
+        <velocidadMaxima>310.6</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>70</id>
+        <modelo>Talgo 318</modelo>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>352</capacidadPasajeros>
+        <velocidadMaxima>278.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>71</id>
+        <modelo>Talgo 760</modelo>
+        <numeroVagones>14</numeroVagones>
+        <capacidadPasajeros>560</capacidadPasajeros>
+        <velocidadMaxima>237.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>72</id>
+        <modelo>Talgo 932</modelo>
+        <numeroVagones>13</numeroVagones>
+        <capacidadPasajeros>637</capacidadPasajeros>
+        <velocidadMaxima>285.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>73</id>
+        <modelo>Talgo 356</modelo>
+        <numeroVagones>14</numeroVagones>
+        <capacidadPasajeros>658</capacidadPasajeros>
+        <velocidadMaxima>271.4</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>74</id>
+        <modelo>Talgo 780</modelo>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>561</capacidadPasajeros>
+        <velocidadMaxima>234.3</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>75</id>
+        <modelo>Talgo 552</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>369</capacidadPasajeros>
+        <velocidadMaxima>314.9</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>76</id>
+        <modelo>Talgo 488</modelo>
+        <numeroVagones>14</numeroVagones>
+        <capacidadPasajeros>700</capacidadPasajeros>
+        <velocidadMaxima>270.5</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+      <tren>
+        <id>77</id>
+        <modelo>Talgo 202</modelo>
+        <numeroVagones>9</numeroVagones>
+        <capacidadPasajeros>396</capacidadPasajeros>
+        <velocidadMaxima>318.7</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+  <fabricante>
+    <id>5</id>
+    <nombre>Stadler Rail</nombre>
+    <pais>Suiza</pais>
+    <ciudad>Bussnang</ciudad>
+    <anioFundacion>1942</anioFundacion>
+    <numeroEmpleados>13000</numeroEmpleados>
+    <especialidad>Trenes regionales</especialidad>
+    <trenes>
+      <tren>
+        <id>78</id>
+        <modelo>FLIRT 121</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>204</capacidadPasajeros>
+        <velocidadMaxima>145.6</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>79</id>
+        <modelo>FLIRT 155</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>330</capacidadPasajeros>
+        <velocidadMaxima>143.6</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>80</id>
+        <modelo>FLIRT 860</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>201</capacidadPasajeros>
+        <velocidadMaxima>144.5</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>81</id>
+        <modelo>FLIRT 278</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>231</capacidadPasajeros>
+        <velocidadMaxima>127.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>82</id>
+        <modelo>FLIRT 242</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>216</capacidadPasajeros>
+        <velocidadMaxima>138.6</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>83</id>
+        <modelo>FLIRT 608</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>150</capacidadPasajeros>
+        <velocidadMaxima>142.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>84</id>
+        <modelo>FLIRT 750</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>152</capacidadPasajeros>
+        <velocidadMaxima>129.2</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>85</id>
+        <modelo>FLIRT 474</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>141.9</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>86</id>
+        <modelo>FLIRT 253</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>288</capacidadPasajeros>
+        <velocidadMaxima>158.7</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>87</id>
+        <modelo>FLIRT 386</modelo>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>148.2</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>88</id>
+        <modelo>FLIRT 300</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>198</capacidadPasajeros>
+        <velocidadMaxima>138.4</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>89</id>
+        <modelo>FLIRT 394</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>284</capacidadPasajeros>
+        <velocidadMaxima>141.4</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+      <tren>
+        <id>90</id>
+        <modelo>FLIRT 802</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>284</capacidadPasajeros>
+        <velocidadMaxima>133.1</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+  <fabricante>
+    <id>6</id>
+    <nombre>Hyundai Rotem</nombre>
+    <pais>Corea del Sur</pais>
+    <ciudad>Uiwang</ciudad>
+    <anioFundacion>1999</anioFundacion>
+    <numeroEmpleados>3500</numeroEmpleados>
+    <especialidad>Hidrógeno y alta velocidad</especialidad>
+    <trenes>
+      <tren>
+        <id>91</id>
+        <modelo>HyRail 597</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>136</capacidadPasajeros>
+        <velocidadMaxima>128.2</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>92</id>
+        <modelo>HyRail 425</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>255</capacidadPasajeros>
+        <velocidadMaxima>125.1</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>93</id>
+        <modelo>HyRail 508</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>160</capacidadPasajeros>
+        <velocidadMaxima>116.4</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>94</id>
+        <modelo>HyRail 946</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>180</capacidadPasajeros>
+        <velocidadMaxima>128.4</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>95</id>
+        <modelo>HyRail 606</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>344</capacidadPasajeros>
+        <velocidadMaxima>123.6</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>96</id>
+        <modelo>HyRail 326</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>136</capacidadPasajeros>
+        <velocidadMaxima>129.6</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>97</id>
+        <modelo>HyRail 730</modelo>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>344</capacidadPasajeros>
+        <velocidadMaxima>148.0</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>98</id>
+        <modelo>HyRail 401</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>144</capacidadPasajeros>
+        <velocidadMaxima>127.3</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>99</id>
+        <modelo>HyRail 113</modelo>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>126</capacidadPasajeros>
+        <velocidadMaxima>139.8</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+      <tren>
+        <id>100</id>
+        <modelo>HyRail 703</modelo>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>258</capacidadPasajeros>
+        <velocidadMaxima>120.5</velocidadMaxima>
+        <tipoCombustible>Hidrogeno</tipoCombustible>
+      </tren>
+    </trenes>
+  </fabricante>
+</fabricantes>

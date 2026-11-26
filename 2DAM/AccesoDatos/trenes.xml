@@ -1,0 +1,1911 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<trenes>
+    <tren>
+        <id>1</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>2</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>3</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>4</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>5</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>6</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>7</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>8</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>9</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>10</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>11</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>12</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>13</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>14</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>15</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>16</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>17</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>18</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>19</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>20</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>21</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>22</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>23</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>24</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>25</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>26</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>27</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>28</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>29</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>30</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>31</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>32</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>33</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>34</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>35</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>36</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>37</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>38</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>39</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>40</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>41</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>42</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>43</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>44</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>45</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>46</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>47</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>48</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>49</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>50</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>51</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>52</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>53</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>54</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>55</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>56</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>57</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>58</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>59</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>60</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>61</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>62</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>63</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>64</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>65</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>66</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>67</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>68</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>69</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>70</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>71</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>72</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>73</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>74</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>75</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>76</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>77</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>78</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>79</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>80</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>81</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>82</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>83</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>84</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>85</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>86</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>87</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>88</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>89</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>90</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>91</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>92</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>93</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>94</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>95</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>96</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>97</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>98</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>99</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>100</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>101</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>102</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>103</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>104</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>105</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>106</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>107</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>108</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>109</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>110</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>111</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>112</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>113</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>114</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>115</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>116</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>117</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>118</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>119</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>120</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>121</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>122</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>123</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>124</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>125</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>126</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>127</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>128</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>129</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>130</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>131</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>132</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>133</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>134</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>135</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>136</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>137</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>138</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>139</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>140</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>141</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>142</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>143</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>144</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>145</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>146</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>147</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>148</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>149</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>150</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>151</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>152</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>153</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>154</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>155</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>156</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>157</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>158</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>159</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>160</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>161</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>162</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>163</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>164</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>165</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>166</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>167</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>168</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>169</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>170</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>171</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>172</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>173</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>174</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>175</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>176</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>177</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>178</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>179</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>180</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>181</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>182</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>183</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>184</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>185</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>186</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>187</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>188</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>189</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>190</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>191</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>192</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>193</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>194</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>195</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>196</id>
+        <modelo>AVE S103</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>404</capacidadPasajeros>
+        <velocidadMaxima>350.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>197</id>
+        <modelo>Alvia S120</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>238</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>198</id>
+        <modelo>Avant S104</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>237</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>199</id>
+        <modelo>Talgo Avril</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>12</numeroVagones>
+        <capacidadPasajeros>581</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>200</id>
+        <modelo>Civia 463</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>169</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>201</id>
+        <modelo>Civia 465</modelo>
+        <fabricante>4</fabricante>
+        <numeroVagones>5</numeroVagones>
+        <capacidadPasajeros>280</capacidadPasajeros>
+        <velocidadMaxima>120.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>202</id>
+        <modelo>Alvia S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>203</id>
+        <modelo>Euromed S130</modelo>
+        <fabricante>2</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>299</capacidadPasajeros>
+        <velocidadMaxima>250.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>204</id>
+        <modelo>S449 Regional</modelo>
+        <fabricante>5</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>185</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>205</id>
+        <modelo>S599 Diesel</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>3</numeroVagones>
+        <capacidadPasajeros>186</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>206</id>
+        <modelo>S730 Hybrid</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>11</numeroVagones>
+        <capacidadPasajeros>265</capacidadPasajeros>
+        <velocidadMaxima>240.0</velocidadMaxima>
+        <tipoCombustible>Hibrido</tipoCombustible>
+    </tren>
+    <tren>
+        <id>207</id>
+        <modelo>S112 AVE</modelo>
+        <fabricante>1</fabricante>
+        <numeroVagones>8</numeroVagones>
+        <capacidadPasajeros>365</capacidadPasajeros>
+        <velocidadMaxima>330.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>208</id>
+        <modelo>TRD 594</modelo>
+        <fabricante>6</fabricante>
+        <numeroVagones>2</numeroVagones>
+        <capacidadPasajeros>124</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Diesel</tipoCombustible>
+    </tren>
+    <tren>
+        <id>209</id>
+        <modelo>Alstom Coradia</modelo>
+        <fabricante>7</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>220</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>210</id>
+        <modelo>Stadler Flirt</modelo>
+        <fabricante>8</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>250</capacidadPasajeros>
+        <velocidadMaxima>160.0</velocidadMaxima>
+        <tipoCombustible>Electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>211</id>
+        <modelo/>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>45</capacidadPasajeros>
+        <velocidadMaxima>60.0</velocidadMaxima>
+        <tipoCombustible>electrico</tipoCombustible>
+    </tren>
+    <tren>
+        <id>212</id>
+        <modelo>patata</modelo>
+        <fabricante>3</fabricante>
+        <numeroVagones>4</numeroVagones>
+        <capacidadPasajeros>1</capacidadPasajeros>
+        <velocidadMaxima>10.0</velocidadMaxima>
+        <tipoCombustible>electrico</tipoCombustible>
+    </tren>
+</trenes>

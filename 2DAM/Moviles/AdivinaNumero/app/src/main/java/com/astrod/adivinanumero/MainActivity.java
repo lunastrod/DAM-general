@@ -36,7 +36,6 @@ public class MainActivity extends AppCompatActivity {
         TextView txtPista=findViewById(R.id.txtPista);
         EditText editNumero=findViewById(R.id.editNumero);
 
-
         Random rd=new Random();
         int randomNumber=rd.nextInt(100)+1;
         txtIntentos.setText("Intentos restantes: "+intentos);
@@ -55,7 +54,6 @@ public class MainActivity extends AppCompatActivity {
                         adivinado=true;
                         btnComparacion.setEnabled(false);
                         mainLayout.setBackgroundColor(Color.parseColor("#55FF55"));
-
                     } else{
                         txtPista.setText("El numero es menor");
                         intentos--;

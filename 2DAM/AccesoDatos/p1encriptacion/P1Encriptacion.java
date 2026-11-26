@@ -54,7 +54,6 @@ public class P1Encriptacion {
     }
 
     public static void opcionEncriptar(Scanner sc) {
-
         System.out.print("Introduce el nombre del fichero: ");
         String nombreFichero = sc.nextLine().strip();
         //System.out.println("nombre: "+nombreFichero);

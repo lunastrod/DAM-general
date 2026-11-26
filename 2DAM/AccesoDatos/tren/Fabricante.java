@@ -12,7 +12,6 @@ public class Fabricante implements Serializable {
     private int anioFundacion;
     private int numeroEmpleados;
     private String especialidad;
-    private boolean activo;
 
     // Constructor
     public Fabricante(int id, String nombre, String pais, String ciudad,
@@ -59,7 +58,6 @@ public class Fabricante implements Serializable {
                 ", anioFundacion=" + anioFundacion +
                 ", numeroEmpleados=" + numeroEmpleados +
                 ", especialidad='" + especialidad + '\'' +
-                ", activo=" + activo +
                 '}';
     }
 }

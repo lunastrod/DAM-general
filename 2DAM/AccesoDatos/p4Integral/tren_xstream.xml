@@ -1,0 +1,9 @@
+<tren>
+  <id>12</id>
+  <modelo>S112 AVE</modelo>
+  <fabricante>1</fabricante>
+  <numeroVagones>8</numeroVagones>
+  <capacidadPasajeros>365</capacidadPasajeros>
+  <velocidadMaxima>330.0</velocidadMaxima>
+  <tipoCombustible>Electrico</tipoCombustible>
+</tren>

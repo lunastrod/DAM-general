@@ -53,6 +53,7 @@
             android:layout_height="73dp"
             android:text="Prueba este número"
             android:textSize="24dp" />
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

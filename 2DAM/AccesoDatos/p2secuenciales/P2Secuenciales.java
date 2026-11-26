@@ -15,6 +15,21 @@ import java.io.ObjectOutputStream;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+/*
+El programa tendrá que realizar las siguientes acciones:
+1.- Crear un fichero binario con la información de la entidad (empleados en el ejemplo) a partir
+de arrays generados por la IA con la información que se haya definido.
+2.- A partir de ese fichero binario, se generará un fichero de texto en el que cada línea contendrá
+la información de cada elemento de la entidad con su información separada por “;”. En el
+ejemplo cada línea tendrá la información de un empleado y sus datos estarán separados por “;”.
+3.- A partir de ese fichero de texto se creará un fichero de objetos con la información de cada
+uno de los elementos del fichero de texto generado. En el ejemplo un fichero objetos de
+empleados.
+4.- Realizar una consulta, la que quiera el alumno, del fichero de objetos. En el ejemplo “Pedir
+por pantalla un código de departamento y visualizar los empleados que trabajan en ese
+departamento”.
+*/
+
 public class P2Secuenciales {
     private static final Tren[] trenes = {
         new Tren("AVE S-102", 1, (short) 12, 316, 330.0, "Electrico", false),
